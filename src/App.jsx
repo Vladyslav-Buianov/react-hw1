@@ -14,7 +14,7 @@ const colors = ["Червоний", "Синій", "Зелений"];
       <h1>{name}</h1>
       <p>{welcome}</p>
       <img src={imageUrl} alt={imgDesk} />
-      <a href={site.url}>{site.name}</a>
+      <a target="_blank" href={site.url}>{site.name}</a>
       <p>{numberOne} + {numberTwo} = {numberOne + numberTwo}</p>
       <ul>{colors.map((color)=> {
         return(
