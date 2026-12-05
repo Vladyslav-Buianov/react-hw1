@@ -3,8 +3,8 @@ import './App.css'
 function App() {
 const name = "Владислав Буянов";
 const welcome = "Ласкаво просимо до нашого сайту!";
-const imageUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkm99dOdmRY5uVk-3eyVDjcL-oC4szlDod60IdWMeF1w&s=10";
-const imgDesk = "Verity";
+const imageUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN91t-J6btQrjDpQSi4pEo5JQLkJG4c0KtNp_14vXx-g&s=10";
+const imgDesk = "Luffy Gear 5";
 const site = {name: "Youtube", url: "https://www.youtube.com/"};
 const numberOne = 2;
 const numberTwo = 6;
